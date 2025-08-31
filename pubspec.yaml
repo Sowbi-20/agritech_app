@@ -9,16 +9,21 @@ environment:
   sdk: '>=3.9.0 <4.0.0'
 
 dependencies:
-  geolocator: ^11.0.0
+  flutter:
+    sdk: flutter
+
+  # Networking
+  http: ^1.2.2
+  geolocator: ^11.1.0
   geocoding: ^2.1.0
+
+  # Local storage
   hive: ^2.2.3
   hive_flutter: ^1.1.0
   path_provider: ^2.1.2
 
-  flutter:
-    sdk: flutter
+  # State management & fonts
   provider: ^6.1.2
-  http: ^1.2.2
   google_fonts: ^6.2.1
 
 dev_dependencies:

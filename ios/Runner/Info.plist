@@ -45,5 +45,10 @@
 	<true/>
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
+
+    <!-- Add this for location permission -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>We need your location to show local weather</string>
+
 </dict>
 </plist>
